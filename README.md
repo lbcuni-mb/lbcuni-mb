@@ -17,4 +17,4 @@ I'm a first-year **BSc Computer Science** student at **Leeds Beckett University*
 
 ## AI use
 
-I use AI tools (GitHub Copilot and Claude) to explain ideas, check my code and fix errors, and I declare this in each repo. The code and answers in my work are my own, and I can explain every line.
+I use AI tools (GitHub Copilot and Claude) to explain ideas, check my code and fix errors, and I declare this in each repo.
